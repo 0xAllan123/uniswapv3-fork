@@ -6,7 +6,7 @@ A Uniswap V3 clone built from scratch for educational purposes. Part of free and
 
 ## Questions?
 
-Each milestone has its own section in [the GitHub Discussions](https://github.com/Jeiwan/uniswapv3-book/discussions).
+Each milestone has its own section in [the GitHub Discussions](https://github.com/0xAllan123/uniswapv3-book/discussions).
 Don't hesitate to ask questions about anything that's not clear in the book!
 
 ## How to Run
